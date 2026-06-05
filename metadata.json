@@ -1,0 +1,6 @@
+{
+  "name": "Mandal Fashion",
+  "description": "An elegant, high-fidelity boutique and fashion e-commerce experience for Mandal Fashion, featuring premium kurtis, traditional wear, modern collections, and interactive products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
